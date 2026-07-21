@@ -18,9 +18,9 @@ The objective of this project is to develop a Multiple Linear Regression model t
 4. **Model Evaluation**: Tested the model's performance using MAE, MSE, and R-squared metrics, and visualized the results using a scatter plot.
 
 ## Results
-* **Mean Absolute Error (MAE)**: [Insert your MAE result]
-* **Mean Squared Error (MSE)**: [Insert your MSE result]
-* **R-squared Score**: [Insert your R2 result]
+* **Mean Absolute Error (MAE)**: 4181.19
+* **Mean Squared Error (MSE)**: 33596915.85
+* **R-squared Score**: 0.7836
 
 ## Conclusion
 The model highlights that smoking status, age, and BMI are primary drivers of medical insurance charges. While the linear regression model explains a significant amount of the variance, its main limitation is the inability to perfectly capture complex, non-linear health relationships, which can sometimes result in underpredicting costs for complex, high-risk medical scenarios.
